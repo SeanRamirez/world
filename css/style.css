@@ -92,3 +92,46 @@ body.region-change #district{animation:pop .5s}
  .maplibregl-ctrl-bottom-right{bottom:60px}
  .maplibregl-ctrl-bottom-left{display:none}
 }
+
+/* ---------- missions ---------- */
+#card .row{flex-wrap:wrap}
+#card .row .msn{background:var(--pink);color:#2b2d44}
+#mission{position:fixed;inset:0;z-index:60;background:rgba(25,26,42,.72);display:grid;place-items:center;padding:14px;overflow:auto;backdrop-filter:blur(3px)}
+#mission[hidden],#hud[hidden]{display:none}
+.sheet{position:relative;background:var(--bar);border-radius:12px;width:100%;max-width:440px;padding:20px;box-shadow:0 18px 50px #000a;animation:rise .25s ease-out}
+@keyframes rise{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
+.sheet .x{position:absolute;top:8px;right:12px;font-size:28px;opacity:.7}
+.sheet h2{font:34px var(--f-title);letter-spacing:.06em;margin:0 0 8px}
+.sheet label{display:block;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.08em;margin:10px 0 0}
+.sheet input,.sheet textarea{display:block;width:100%;margin-top:4px;padding:10px 11px;border-radius:7px;border:0;background:var(--bar2);color:#fff;font:16px var(--f-body);outline:2px solid transparent;resize:none}
+.sheet input:focus,.sheet textarea:focus{outline-color:var(--pink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0}
+.chips button{background:var(--bar2);padding:6px 11px;border-radius:16px;font-size:13px;font-weight:600}
+.actions{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.actions button,.actions a{background:var(--bar2);padding:11px 14px;border-radius:8px;font:600 15px var(--f-body);color:#fff;text-decoration:none;flex:1 1 auto;text-align:center}
+.actions .primary{background:var(--pink);color:#2b2d44}
+.mc{border-top:5px solid var(--c)}
+.mc .banner{display:inline-block;background:var(--pink);color:#fff;font:26px var(--f-title);letter-spacing:.1em;padding:3px 22px 3px 12px;margin:14px 0 8px -20px;clip-path:polygon(0 0,100% 0,92% 100%,0 100%);animation:slide .5s ease-out}
+@keyframes slide{from{transform:translateX(-120%)}to{transform:none}}
+.mc h2{font-size:46px;line-height:1;margin:4px 0}
+.from{color:var(--mute);font-size:14px}
+.objs{margin:14px 0;padding:0;list-style:none;font-size:17px;font-weight:600}
+.objs li{padding:7px 0 7px 26px;position:relative}.objs li::before{content:'';position:absolute;left:4px;top:13px;width:11px;height:11px;border-radius:50%;background:var(--c)}
+.dest{display:flex;gap:12px;align-items:center;background:#ffffff12;padding:11px 12px;border-radius:8px;margin-top:6px}
+.dest small,.meta small{display:block;color:var(--mute);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.dest b{font:24px var(--f-title);letter-spacing:.05em}
+.meta{margin-top:10px}.meta small{display:inline;margin-right:8px}.reward b{color:#ffd76a;font-size:18px}
+.passed{text-align:center}.pass{font:56px/1 var(--f-title);letter-spacing:.08em;color:#ffd76a;text-shadow:0 3px 0 #0006;animation:slide .5s ease-out;margin:10px 0}
+.reward-big{background:#ffffff12;border-radius:10px;padding:12px;margin-top:10px}.reward-big small{display:block;color:var(--mute);font-size:11px;text-transform:uppercase;letter-spacing:.1em}.reward-big b{font-size:22px;color:#ffd76a}
+#hud{position:fixed;top:54px;left:50%;transform:translateX(-50%);width:min(380px,calc(100% - 16px));background:var(--bar);border-radius:10px;padding:10px 14px 12px;z-index:22;box-shadow:0 8px 24px #0006;border-left:5px solid var(--pink)}
+#hud .ht{font:20px var(--f-title);letter-spacing:.08em;color:var(--pink)}
+#hud ul{list-style:none;margin:6px 0 0;padding:0;font-weight:600;font-size:15px}
+#hud li{padding:5px 0 5px 26px;position:relative;cursor:pointer}
+#hud li::before{content:'';position:absolute;left:2px;top:7px;width:13px;height:13px;border:2px solid #fff;border-radius:3px}
+#hud li.ok{opacity:.55;text-decoration:line-through}#hud li.ok::before{background:#4fd1a5;border-color:#4fd1a5}
+#hud .actions{margin-top:8px}#hud .actions button,#hud .actions a{padding:8px 10px;font-size:14px}
+.mpin{width:46px;height:46px;position:relative;cursor:pointer}
+.mpin i{position:absolute;inset:0;border-radius:50%;background:#f06fa0;opacity:.5;animation:ping 1.6s infinite}
+.mpin b{position:absolute;inset:7px;border-radius:50%;background:#f06fa0;border:3px solid #fff;color:#fff;display:grid;place-items:center;font-size:17px;box-shadow:0 3px 10px #0006}
+@keyframes ping{from{transform:scale(.6);opacity:.7}to{transform:scale(1.5);opacity:0}}
+@media (max-width:760px){#hud{top:56px}}
