@@ -1,0 +1,19 @@
+{
+  "areas": [
+    { "id": "jax", "name": "Jacksonville, FL", "center": [-81.55, 30.29], "zoom": 10.2 },
+    { "id": "staug", "name": "St. Augustine, FL", "center": [-81.29, 29.87], "zoom": 11.4 },
+    { "id": "vidalia", "name": "Vidalia & Toombs Co., GA", "center": [-82.36, 32.16], "zoom": 10.2 }
+  ],
+  "regions": [
+    { "id": "jax-downtown",  "area": "jax",    "name": "Downtown",           "type": "urban", "bbox": [-81.680, 30.310, -81.630, 30.345], "zoom": 14.3 },
+    { "id": "jax-riverside", "area": "jax",    "name": "Riverside",          "type": "urban", "bbox": [-81.725, 30.295, -81.665, 30.335], "zoom": 14.0 },
+    { "id": "jax-sanmarco",  "area": "jax",    "name": "San Marco",          "type": "urban", "bbox": [-81.680, 30.278, -81.630, 30.312], "zoom": 14.2 },
+    { "id": "jax-beach",     "area": "jax",    "name": "Jax Beach",          "type": "beach", "bbox": [-81.425, 30.255, -81.385, 30.325], "zoom": 13.6 },
+    { "id": "jax-pontevedra","area": "jax",    "name": "Ponte Vedra",        "type": "beach", "bbox": [-81.400, 30.170, -81.320, 30.255], "zoom": 13.0 },
+    { "id": "sa-historic",   "area": "staug",  "name": "Historic District",  "type": "urban", "bbox": [-81.330, 29.880, -81.295, 29.905], "zoom": 14.6 },
+    { "id": "sa-beach",      "area": "staug",  "name": "St. Augustine Beach","type": "beach", "bbox": [-81.285, 29.835, -81.240, 29.875], "zoom": 13.8 },
+    { "id": "vid-downtown",  "area": "vidalia","name": "Downtown Vidalia",   "type": "urban", "bbox": [-82.440, 32.195, -82.385, 32.240], "zoom": 14.0 },
+    { "id": "vid-lyons",     "area": "vidalia","name": "Lyons",              "type": "urban", "bbox": [-82.345, 32.185, -82.295, 32.225], "zoom": 14.2 },
+    { "id": "toombs-wild",   "area": "vidalia","name": "Toombs County Wilds","type": "wild",  "bbox": [-82.420, 32.050, -82.200, 32.185], "zoom": 11.5 }
+  ]
+}

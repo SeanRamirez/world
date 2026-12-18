@@ -1,0 +1,42 @@
+[
+ {
+  "id": "jax-downtown",
+  "count": 377
+ },
+ {
+  "id": "jax-riverside",
+  "count": 369
+ },
+ {
+  "id": "jax-sanmarco",
+  "count": 165
+ },
+ {
+  "id": "jax-beach",
+  "count": 261
+ },
+ {
+  "id": "jax-pontevedra",
+  "count": 123
+ },
+ {
+  "id": "sa-historic",
+  "count": 573
+ },
+ {
+  "id": "sa-beach",
+  "count": 71
+ },
+ {
+  "id": "vid-downtown",
+  "count": 44
+ },
+ {
+  "id": "vid-lyons",
+  "count": 30
+ },
+ {
+  "id": "toombs-wild",
+  "count": 22
+ }
+]

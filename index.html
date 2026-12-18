@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#3d405f">
+<title>First Coast — Open World Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="map" aria-label="Map"></div>
+
+<header id="topbar">
+  <div class="clock" title="Local time"><span id="clock">--:--</span></div>
+  <div class="area-pick">
+    <button id="areaBtn" aria-haspopup="true"><span class="pin">●</span><span id="areaName">Jacksonville</span><span class="caret">▾</span></button>
+    <div id="areaMenu" class="menu" hidden></div>
+  </div>
+  <nav class="tabs">
+    <button class="tab active" data-tab="map">Map</button>
+    <button class="tab" data-tab="search">Search</button>
+    <button class="tab" data-tab="guide">Guide</button>
+  </nav>
+  <div class="top-right">
+    <button id="allBtn" class="icon" title="Whole area"><svg viewBox="0 0 24 24"><path d="M4 4h6v2H6v4H4zM14 4h6v6h-2V6h-4zM4 14h2v4h4v2H4zM18 14h2v6h-6v-2h4z"/></svg></button>
+    <button id="locBtn" class="icon" title="My location"><svg viewBox="0 0 24 24"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm-1-6v3.1A7 7 0 0 0 5.1 11H2v2h3.1A7 7 0 0 0 11 18.9V22h2v-3.1a7 7 0 0 0 5.9-5.9H22v-2h-3.1A7 7 0 0 0 13 5.1V2z"/></svg></button>
+  </div>
+</header>
+
+<nav id="rail" aria-label="Categories"></nav>
+
+<div id="district"><span id="districtName">—</span><i class="ring"></i></div>
+
+<div id="minimap"><div id="mm"></div><div class="north">N</div><i class="you"></i></div>
+
+<div id="hints">
+  <button data-act="3d"><span>3D view</span><kbd>T</kbd></button>
+  <button data-act="rotate"><span>Rotate</span><kbd>Q</kbd><kbd>E</kbd></button>
+  <button data-act="north" id="northBtn"><span>Face north</span><kbd>N</kbd></button>
+  <button data-act="lists"><span>Saved</span><kbd>L</kbd></button>
+  <button data-act="guide"><span>Guide</span><kbd>?</kbd></button>
+</div>
+
+<aside id="panel" hidden>
+  <button class="close" id="panelClose" aria-label="Close">×</button>
+  <div id="panelBody"></div>
+</aside>
+
+<div id="card" hidden></div>
+<div id="toast" hidden></div>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
